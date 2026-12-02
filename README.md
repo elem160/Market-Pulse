@@ -17,6 +17,12 @@
 
 **SentimentPulse** is an enterprise-grade market sentiment research platform and dual-stage neural analysis engine. It ingests current-session financial headlines across premier global publishers, filters noise and syndication duplicates, analyzes directional polarity using a locally hosted FinBERT transformer model, audits market-moving catalysts via OpenRouter LLMs (Nvidia Nemotron 3 Ultra / Super), and computes an uncalibrated directional verdict (**BUY**, **HOLD**, or **SELL**).
 
+### Academic Report & Repository
+
+- **Repository**: [github.com/elem160/SentimentPulse](https://github.com/elem160/SentimentPulse)
+- **Final Report (15 pages)**: [`docs/report/Full_Report.pdf`](docs/report/Full_Report.pdf) — project motivation, five-track prompting workflow, architecture & live evaluation, and business model.
+- **Technical & Prompting Annexes (10 pages)**: [`docs/report/Annexes.pdf`](docs/report/Annexes.pdf) — reconstructed multi-stage prompts, scoring formulas, stress/multilingual benchmarks, unit costs, and pricing sensitivity.
+
 ### Key Capabilities
 
 - **Universal Multi-Asset Coverage**:
@@ -338,8 +344,8 @@ npm.cmd run build
 
 ```powershell
 # 1. Clone repository
-git clone https://github.com/elem160/Market-Sentiment-2.git
-cd "Market Sentiment 2"
+git clone https://github.com/elem160/SentimentPulse.git
+cd SentimentPulse
 
 # 2. Create virtual environment & install dependencies
 python -m venv .venv
@@ -419,6 +425,7 @@ Market Sentiment 2/
 │   ├── config.py                 # Pydantic Settings & path anchoring
 │   └── main.py                   # FastAPI application & lifespan management
 ├── docs/                         # Documentation & historical records
+│   ├── report/                   # Final academic report (Full_Report.pdf) & annexes (Annexes.pdf)
 │   ├── CHANGELOG.md              # Semantic version changelog
 │   ├── auditor_progress_handover.md # Auditor remediation handover
 │   ├── implementation_log.md     # Task-by-task execution log
